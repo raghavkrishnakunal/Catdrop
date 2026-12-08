@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Catdrop</string>
+    <string name="nav_upload">Upload</string>
+    <string name="nav_media">All media</string>
+    <string name="nav_settings">Settings</string>
+    <string name="drop_zone_title">Add photos, videos, or audio</string>
+    <string name="drop_zone_subtitle">Drop files here, paste from clipboard, or browse. Max 200 MB per file.</string>
+    <string name="action_select_media">Photos &amp; video</string>
+    <string name="action_select_files">Files</string>
+    <string name="action_select_folder">Folder</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_retry_failed">Retry failed</string>
+    <string name="action_copy_all">Copy all</string>
+    <string name="action_copy_selected">Copy selected</string>
+    <string name="action_export_csv">Export CSV</string>
+    <string name="action_clear_all">Clear all</string>
+    <string name="clear_dialog_title">Clear all items?</string>
+    <string name="clear_dialog_message">This clears only this app\u2019s list and local upload queue. Files already uploaded to Catbox will not be deleted.</string>
+    <string name="clear_dialog_confirm">Clear list</string>
+    <string name="action_cancel">Cancel</string>
+</resources>

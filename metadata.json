@@ -1,0 +1,6 @@
+{
+  "name": "Catdrop",
+  "description": "Minimal media uploader for Catbox with background queue, format conversion, and link management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
